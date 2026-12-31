@@ -54,7 +54,9 @@ Then pass `output_path: "/out/figure.pdf"` and the file appears in `C:\diagrams`
 
 ### Remote / self-hosted (HTTP)
 
-The same server speaks [Streamable HTTP](https://modelcontextprotocol.io/docs/concepts/transports) when `PORT` is set (or `MCP_TRANSPORT=http`), so it can be deployed to any container host — Railway, Fly.io, etc. — straight from the Dockerfile:
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/mermaid-render-mcp)
+
+The same server speaks [Streamable HTTP](https://modelcontextprotocol.io/docs/concepts/transports) when `PORT` is set (or `MCP_TRANSPORT=http`), so it can be deployed to any container host — one click via the [Railway template](https://railway.com/deploy/mermaid-render-mcp), or anywhere else straight from the Dockerfile:
 
 - Endpoint: `POST /mcp` (health check at `/healthz`)
 - Set `AUTH_TOKEN` to require `Authorization: Bearer <token>`
