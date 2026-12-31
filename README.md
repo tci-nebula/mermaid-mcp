@@ -19,7 +19,7 @@ graph TD
 
 …and `render_diagram` turns it into this (note the bilingual labels — CJK fonts work out of the box in the Docker image and remote deployments):
 
-<img src="docs/example.png" alt="Rendered bilingual flowchart: Input stream → Parse → Valid? → Render / Handle error" width="420">
+<img src="https://raw.githubusercontent.com/tci-nebula/mermaid-mcp/main/docs/example.png" alt="Rendered bilingual flowchart: Input stream → Parse → Valid? → Render / Handle error" width="420">
 
 The same syntax can come back as a print-ready **PDF** or an **editable draw.io file** instead — whichever format the person receiving it works in.
 

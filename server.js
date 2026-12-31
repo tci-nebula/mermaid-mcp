@@ -30,7 +30,7 @@ function textError(text) {
 // path-traversal surface.
 export function createServer({ allowOutputPath = true } = {}) {
   const server = new Server(
-    { name: 'mermaid-render-mcp', version: '1.3.0' },
+    { name: 'mermaid-render-mcp', version: '1.3.1' },
     { capabilities: { tools: {} } }
   );
 
