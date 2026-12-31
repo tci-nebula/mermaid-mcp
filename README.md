@@ -4,7 +4,34 @@
 
 An [MCP](https://modelcontextprotocol.io/) server that renders [Mermaid](https://mermaid.js.org/) diagrams to PNG, SVG, or PDF — or converts them to editable [draw.io](https://www.drawio.com/) files. Give your LLM the ability to turn diagram syntax into actual images and documents.
 
+## What it looks like
+
+Your LLM writes this…
+
+```
+graph TD
+  A["受信ストリーム / Input stream"] --> B["解析 / Parse"]
+  B --> C{"有効? / Valid?"}
+  C -->|"はい / yes"| D["描画 / Render"]
+  C -->|"いいえ / no"| E["エラー処理 / Handle error"]
+  D --> F["PNG · PDF · draw.io"]
+```
+
+…and `render_diagram` turns it into this (note the bilingual labels — CJK fonts work out of the box in the Docker image and remote deployments):
+
+<img src="docs/example.png" alt="Rendered bilingual flowchart: Input stream → Parse → Valid? → Render / Handle error" width="420">
+
+The same syntax can come back as a print-ready **PDF** or an **editable draw.io file** instead — whichever format the person receiving it works in.
+
 ## Quick start
+
+### Not technical? Start here
+
+If you use **Claude Code** (or another AI coding assistant), you don't need to understand any of the commands below — paste this prompt and the assistant sets everything up:
+
+> Please install the Mermaid diagram renderer for me: run `claude mcp add mermaid -- npx -y mermaid-render-mcp`, wait for it to finish, then render a small test flowchart as a PNG to confirm it works. After that, whenever I describe a diagram, draw it with this tool and save it in the format I ask for (PNG, PDF, or draw.io).
+
+For a whole office: have one technical person (or IT) deploy the [Railway template](https://railway.com/deploy/mermaid-render-mcp) once, then everyone connects to the same URL — no installs on individual machines.
 
 ### Claude Code
 
