@@ -138,6 +138,12 @@ draw.io export is pure JavaScript — a flowchart parser plus [dagre](https://gi
 - [x] npm package ([`mermaid-render-mcp`](https://www.npmjs.com/package/mermaid-render-mcp))
 - [x] Remote-hosted server option (Streamable HTTP transport)
 
+## Feedback
+
+- **Bugs** → [open an issue](https://github.com/tci-nebula/mermaid-mcp/issues)
+- **Questions, ideas, show & tell** → [GitHub Discussions](https://github.com/tci-nebula/mermaid-mcp/discussions)
+- **Private or security matters** → nick.kovac@targetcast.jp (see [SECURITY.md](SECURITY.md))
+
 ## License
 
 [MIT](LICENSE)
